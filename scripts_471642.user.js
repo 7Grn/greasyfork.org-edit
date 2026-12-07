@@ -6,8 +6,8 @@
 // @match        *://*/*
 // @exclude      https://gitlab.com/*
 // @exclude      https://*.gitlab.com/*
-// @exclude      *://github.com/*
-// @exclude      *://*.github.com/*
+// @exclude      https://github.com/*
+// @exclude      https://*.github.com/*
 // @exclude      *://github.githubassets.com/*
 // @exclude      *://*.githubassets.com/*
 // @exclude      *://raw.githubusercontent.com/*
@@ -17,6 +17,8 @@
 // @exclude      https://act.miyoushe.com/*
 // @exclude      https://act-webstatic.hoyoverse.com*
 // @exclude      https://webstatic.hoyoverse.com/*
+// @exclude      https://reseam.app/*
+// @exclude      https://*.reseam.app/*
 // @grant        none
 // @run-at       document-start
 // @noframes     false
