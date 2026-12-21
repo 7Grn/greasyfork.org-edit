@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         no canvas, webgl
 // @namespace    https://violentmonkey.github.io
-// @version      1.0.1
+// @version      1.0.2
 // @description  block obtaining the 2d and webgl canvas and disables render
 // @author       7grn
 // @match        *://*/*
@@ -16,6 +16,8 @@
 // @exclude      *://raw.githubusercontent.com/*
 // @exclude      *://*.githubusercontent.com/*
 // @run-at       document-start
+// @downloadURL https://raw.githubusercontent.com/7Grn/greasyfork.org-edit/main/local_nocanvas.user.js
+// @updateURL https://raw.githubusercontent.com/7Grn/greasyfork.org-edit/main/local_nocanvas.user.js
 // @grant        none
 // ==/UserScript==
 
