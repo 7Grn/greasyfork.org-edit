@@ -27,8 +27,10 @@
 // @exclude     *://*.githubassets.com/*
 // @exclude     *://raw.githubusercontent.com/*
 // @exclude     *://*.githubusercontent.com/*
-// @version     1.0.edit.4
+// @version     1.0.edit.5
 // @run-at      document-start
+// @downloadURL https://github.com/7Grn/greasyfork.org-edit/raw/refs/heads/main/scripts_421225.user.js
+// @updateURL https://github.com/7Grn/greasyfork.org-edit/raw/refs/heads/main/scripts_421225.user.js
 // ==/UserScript==
 (function() {
     console.log("disable-webgl-api: will remove canvas and webGL support");
