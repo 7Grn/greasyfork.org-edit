@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         no svg
 // @namespace    https://violentmonkey.github.io
-// @version      1.0.3
+// @version      1.0.4
 // @description  prevents the render svg elements and deletes or hide existing svg
 // @author       7grn
 // @match        *://*/*
@@ -16,6 +16,8 @@
 // @exclude      *://raw.githubusercontent.com/*
 // @exclude      *://*.githubusercontent.com/*
 // @run-at       document-start
+// @downloadURL https://raw.githubusercontent.com/7Grn/greasyfork.org-edit/main/local_nosvg.user.js
+// @updateURL https://raw.githubusercontent.com/7Grn/greasyfork.org-edit/main/local_nosvg.user.js
 // @grant        none
 // ==/UserScript==
 
