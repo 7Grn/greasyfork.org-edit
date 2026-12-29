@@ -27,7 +27,9 @@
 // @exclude     *://*.githubassets.com/*
 // @exclude     *://raw.githubusercontent.com/*
 // @exclude     *://*.githubusercontent.com/*
-// @version     1.0.edit.5
+// @exclude     https://*.github.io/*
+// @exclude     https://bsky.app/*
+// @version     1.0.edit.6
 // @run-at      document-start
 // @downloadURL https://github.com/7Grn/greasyfork.org-edit/raw/refs/heads/main/scripts_421225.user.js
 // @updateURL https://github.com/7Grn/greasyfork.org-edit/raw/refs/heads/main/scripts_421225.user.js
