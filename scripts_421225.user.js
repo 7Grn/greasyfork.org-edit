@@ -5,9 +5,11 @@
 // @author      k3abird / 7grn(for exclude mihoyo webgl, webgpu page)
 // @include     *
 // @exclude     https://*.google.com/*
-// @exclude     https://github.com/*
+// @exclude      https://gitlab.com/*
+// @exclude      https://*.gitlab.com/*
 // @exclude     https://adguard-*.io/*
 // @exclude     https://bsky.app/*
+// @exclude     https://*.bsky.network/*
 // @exclude     https://get.webgl.org/*
 // @exclude     *://github.com/*
 // @exclude     *://*.github.com/*
@@ -29,8 +31,13 @@
 // @exclude     https://www.enchase.space/*
 // @exclude     https://thorium.rocks/*
 // @exclude     https://www.shadertoy.com/*
-// @exclude     https://www.youtube.com/*
-// @version     1.0.edit.7
+// @exclude     content://*
+// @exclude     devtools://*
+// @exclude     file:*
+// @exclude     files:*
+// @exclude     file://*
+// @exclude     files://*
+// @version     1.0.edit.8
 // @run-at      document-start
 // @downloadURL https://github.com/7Grn/greasyfork.org-edit/raw/refs/heads/main/scripts_421225.user.js
 // @updateURL https://github.com/7Grn/greasyfork.org-edit/raw/refs/heads/main/scripts_421225.user.js
