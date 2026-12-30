@@ -26,8 +26,10 @@
 // @exclude     https://act-webstatic.hoyoverse.com/*
 // @exclude     https://webstatic.hoyoverse.com/*
 // @exclude     https://*.hoyoverse.com/*
-// @exclude     https://endfield.gryphline.com/*
 // @exclude     https://endfield.hypergryph.com/*
+// @exclude     https://*.hypergryph.com/*
+// @exclude     https://endfield.gryphline.com/*
+// @exclude     https://*.gryphline.com/*
 // @exclude     https://zawa-works.github.io/*
 // @exclude     https://www.derschmale.com/*
 // @exclude     https://madebyevan.com/*
@@ -41,7 +43,7 @@
 // @exclude     files:*
 // @exclude     file://*
 // @exclude     files://*
-// @version     1.0.edit.10
+// @version     1.0.edit.11
 // @run-at      document-start
 // @downloadURL https://github.com/7Grn/greasyfork.org-edit/raw/refs/heads/main/scripts_421225.user.js
 // @updateURL https://github.com/7Grn/greasyfork.org-edit/raw/refs/heads/main/scripts_421225.user.js
