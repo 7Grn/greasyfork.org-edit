@@ -41,7 +41,7 @@
 // @exclude     files:*
 // @exclude     file://*
 // @exclude     files://*
-// @version     1.0.edit.9
+// @version     1.0.edit.10
 // @run-at      document-start
 // @downloadURL https://github.com/7Grn/greasyfork.org-edit/raw/refs/heads/main/scripts_421225.user.js
 // @updateURL https://github.com/7Grn/greasyfork.org-edit/raw/refs/heads/main/scripts_421225.user.js
