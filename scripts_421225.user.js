@@ -26,6 +26,8 @@
 // @exclude     https://act-webstatic.hoyoverse.com/*
 // @exclude     https://webstatic.hoyoverse.com/*
 // @exclude     https://*.hoyoverse.com/*
+// @exclude     https://endfield.gryphline.com/*
+// @exclude     https://endfield.hypergryph.com/*
 // @exclude     https://zawa-works.github.io/*
 // @exclude     https://www.derschmale.com/*
 // @exclude     https://madebyevan.com/*
