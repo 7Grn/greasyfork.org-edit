@@ -8,6 +8,8 @@
 // @exclude      https://gitlab.com/*
 // @exclude      https://*.gitlab.com/*
 // @exclude     https://adguard-*.io/*
+// @exclude     https://app.biligame.com/*
+// @exclude     https://*.biligame.com/*
 // @exclude     https://bsky.app/*
 // @exclude     https://*.bsky.network/*
 // @exclude     https://get.webgl.org/*
