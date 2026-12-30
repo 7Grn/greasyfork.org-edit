@@ -1,12 +1,14 @@
 // ==UserScript==
 // @name         Leave No Trace (edit)
-// @version      2.0.edit.9
+// @version      2.0.edit.10
 // @description  Hide browser fingerprint. Derived from "No Fingerprint"
 // @author       janandreiiii / 7grn(for exclude "gitlab.com")
 // @match        *://*/*
 // @exclude      https://gitlab.com/*
 // @exclude      https://*.gitlab.com/*
 // @exclude     https://adguard-*.io/*
+// @exclude     https://app.biligame.com/*
+// @exclude     https://*.biligame.com/*
 // @exclude     https://bsky.app/*
 // @exclude     https://*.bsky.network/*
 // @exclude     https://get.webgl.org/*
